@@ -1,0 +1,1012 @@
+{
+  "tep": {
+    "n_variables": 52,
+    "n_edges": 203,
+    "fit_seconds": 3.8,
+    "train_rows": 1940,
+    "faults": {
+      "1": {
+        "description": "A/C feed ratio step (stream 4)",
+        "truth": [
+          "XMEAS4",
+          "XMV4"
+        ],
+        "twin_detect_delay_min": 12,
+        "twin_detection_rate": 0.90125,
+        "twin_top3": [
+          "XMV4",
+          "XMEAS34",
+          "XMEAS36"
+        ],
+        "twin_hit1": true,
+        "twin_hit3": true,
+        "pca_detect_delay_min": 6,
+        "pca_detection_rate": 0.9975,
+        "pca_top3": [
+          "XMEAS20",
+          "XMEAS38",
+          "XMEAS16"
+        ],
+        "pca_hit1": false,
+        "pca_hit3": false
+      },
+      "4": {
+        "description": "reactor cooling-water inlet temp step",
+        "truth": [
+          "XMEAS21",
+          "XMEAS9",
+          "XMV10"
+        ],
+        "twin_detect_delay_min": null,
+        "twin_detection_rate": 0.02875,
+        "twin_top3": [
+          "XMV10",
+          "XMEAS9",
+          "XMEAS31"
+        ],
+        "twin_hit1": true,
+        "twin_hit3": true,
+        "pca_detect_delay_min": 0,
+        "pca_detection_rate": 0.9975,
+        "pca_top3": [
+          "XMV10",
+          "XMEAS9",
+          "XMEAS2"
+        ],
+        "pca_hit1": true,
+        "pca_hit3": true
+      },
+      "5": {
+        "description": "condenser cooling-water inlet temp step",
+        "truth": [
+          "XMEAS22",
+          "XMV11"
+        ],
+        "twin_detect_delay_min": 6,
+        "twin_detection_rate": 0.23375,
+        "twin_top3": [
+          "XMV4",
+          "XMEAS7",
+          "XMEAS18"
+        ],
+        "twin_hit1": false,
+        "twin_hit3": false,
+        "pca_detect_delay_min": 6,
+        "pca_detection_rate": 0.1925,
+        "pca_top3": [
+          "XMEAS38",
+          "XMEAS4",
+          "XMEAS11"
+        ],
+        "pca_hit1": false,
+        "pca_hit3": false
+      },
+      "6": {
+        "description": "A feed loss (stream 1)",
+        "truth": [
+          "XMEAS1",
+          "XMV3"
+        ],
+        "twin_detect_delay_min": 15,
+        "twin_detection_rate": 0.99375,
+        "twin_top3": [
+          "XMEAS34",
+          "XMEAS36",
+          "XMEAS16"
+        ],
+        "twin_hit1": false,
+        "twin_hit3": false,
+        "pca_detect_delay_min": 0,
+        "pca_detection_rate": 1.0,
+        "pca_top3": [
+          "XMEAS1",
+          "XMV3",
+          "XMEAS20"
+        ],
+        "pca_hit1": true,
+        "pca_hit3": true
+      },
+      "7": {
+        "description": "C header pressure loss (stream 4)",
+        "truth": [
+          "XMEAS4",
+          "XMV4"
+        ],
+        "twin_detect_delay_min": 0,
+        "twin_detection_rate": 0.43,
+        "twin_top3": [
+          "XMV4",
+          "XMEAS36",
+          "XMEAS34"
+        ],
+        "twin_hit1": true,
+        "twin_hit3": true,
+        "pca_detect_delay_min": 0,
+        "pca_detection_rate": 1.0,
+        "pca_top3": [
+          "XMEAS4",
+          "XMV4",
+          "XMEAS16"
+        ],
+        "pca_hit1": true,
+        "pca_hit3": true
+      },
+      "11": {
+        "description": "reactor cooling-water inlet temp random variation",
+        "truth": [
+          "XMEAS21",
+          "XMEAS9",
+          "XMV10"
+        ],
+        "twin_detect_delay_min": 114,
+        "twin_detection_rate": 0.07125,
+        "twin_top3": [
+          "XMV10",
+          "XMEAS9",
+          "XMEAS21"
+        ],
+        "twin_hit1": true,
+        "twin_hit3": true,
+        "pca_detect_delay_min": 18,
+        "pca_detection_rate": 0.53375,
+        "pca_top3": [
+          "XMV10",
+          "XMEAS9",
+          "XMEAS2"
+        ],
+        "pca_hit1": true,
+        "pca_hit3": true
+      },
+      "12": {
+        "description": "condenser cooling-water inlet temp random variation",
+        "truth": [
+          "XMEAS22",
+          "XMV11"
+        ],
+        "twin_detect_delay_min": 9,
+        "twin_detection_rate": 0.98625,
+        "twin_top3": [
+          "XMEAS36",
+          "XMEAS18",
+          "XMEAS7"
+        ],
+        "twin_hit1": false,
+        "twin_hit3": false,
+        "pca_detect_delay_min": 9,
+        "pca_detection_rate": 0.92625,
+        "pca_top3": [
+          "XMEAS11",
+          "XMEAS22",
+          "XMEAS38"
+        ],
+        "pca_hit1": false,
+        "pca_hit3": true
+      },
+      "14": {
+        "description": "reactor cooling-water valve sticking",
+        "truth": [
+          "XMEAS21",
+          "XMEAS9",
+          "XMV10"
+        ],
+        "twin_detect_delay_min": 930,
+        "twin_detection_rate": 0.12,
+        "twin_top3": [
+          "XMEAS21",
+          "XMV10",
+          "XMEAS9"
+        ],
+        "twin_hit1": true,
+        "twin_hit3": true,
+        "pca_detect_delay_min": 6,
+        "pca_detection_rate": 0.99,
+        "pca_top3": [
+          "XMEAS21",
+          "XMV1",
+          "XMEAS2"
+        ],
+        "pca_hit1": true,
+        "pca_hit3": true
+      },
+      "15": {
+        "description": "condenser cooling-water valve sticking",
+        "truth": [
+          "XMEAS22",
+          "XMV11"
+        ],
+        "twin_detect_delay_min": 2034,
+        "twin_detection_rate": 0.03,
+        "twin_top3": [
+          "XMEAS39",
+          "XMEAS36",
+          "XMV11"
+        ],
+        "twin_hit1": false,
+        "twin_hit3": true,
+        "pca_detect_delay_min": 2130,
+        "pca_detection_rate": 0.01375,
+        "pca_top3": [
+          "XMEAS33",
+          "XMEAS38",
+          "XMEAS2"
+        ],
+        "pca_hit1": false,
+        "pca_hit3": false
+      }
+    },
+    "twin_false_alarm_rate": 0.033402922755741124,
+    "pca_false_alarm_rate": 0.016666666666666666,
+    "summary": {
+      "faults": 9,
+      "twin_root_cause_top1": 5,
+      "twin_root_cause_top3": 6,
+      "pca_root_cause_top1": 5,
+      "pca_root_cause_top3": 6,
+      "twin_mean_detection_rate": 0.42166666666666663,
+      "pca_mean_detection_rate": 0.7390277777777778,
+      "twin_false_alarm_rate": 0.033402922755741124,
+      "pca_false_alarm_rate": 0.016666666666666666,
+      "runtime_s": 4.3
+    }
+  },
+  "skab": {
+    "runs": 34,
+    "scoring": "local re-implementation",
+    "f1": 0.774,
+    "far": 49.64,
+    "mar": 9.9,
+    "localisation_twin": {
+      "runs": 30,
+      "top1": 18,
+      "top3": 27
+    },
+    "localisation_raw_deviation": {
+      "runs": 30,
+      "top1": 18,
+      "top3": 30
+    },
+    "localisation_detail": {
+      "other/1.csv": {
+        "twin": [
+          "Temperature",
+          "Accelerometer2RMS",
+          "Accelerometer1RMS"
+        ],
+        "raw": [
+          "Temperature",
+          "Volume_Flow_RateRMS",
+          "Accelerometer2RMS"
+        ],
+        "expected": [
+          "Pressure",
+          "Volume_Flow_RateRMS"
+        ]
+      },
+      "other/14.csv": {
+        "twin": [
+          "Thermocouple",
+          "Volume_Flow_RateRMS",
+          "Accelerometer1RMS"
+        ],
+        "raw": [
+          "Thermocouple",
+          "Volume_Flow_RateRMS",
+          "Accelerometer1RMS"
+        ],
+        "expected": [
+          "Temperature",
+          "Thermocouple"
+        ]
+      },
+      "other/2.csv": {
+        "twin": [
+          "Accelerometer1RMS",
+          "Temperature",
+          "Thermocouple"
+        ],
+        "raw": [
+          "Accelerometer1RMS",
+          "Volume_Flow_RateRMS",
+          "Pressure"
+        ],
+        "expected": [
+          "Pressure",
+          "Volume_Flow_RateRMS"
+        ]
+      },
+      "other/3.csv": {
+        "twin": [
+          "Volume_Flow_RateRMS",
+          "Temperature",
+          "Accelerometer1RMS"
+        ],
+        "raw": [
+          "Volume_Flow_RateRMS",
+          "Temperature",
+          "Thermocouple"
+        ],
+        "expected": [
+          "Pressure",
+          "Volume_Flow_RateRMS"
+        ]
+      },
+      "other/4.csv": {
+        "twin": [
+          "Volume_Flow_RateRMS",
+          "Pressure",
+          "Accelerometer2RMS"
+        ],
+        "raw": [
+          "Volume_Flow_RateRMS",
+          "Pressure",
+          "Current"
+        ],
+        "expected": [
+          "Pressure",
+          "Volume_Flow_RateRMS"
+        ]
+      },
+      "other/5.csv": {
+        "twin": [
+          "Accelerometer2RMS",
+          "Accelerometer1RMS",
+          "Thermocouple"
+        ],
+        "raw": [
+          "Accelerometer2RMS",
+          "Accelerometer1RMS",
+          "Thermocouple"
+        ],
+        "expected": [
+          "Accelerometer1RMS",
+          "Accelerometer2RMS"
+        ]
+      },
+      "other/6.csv": {
+        "twin": [
+          "Accelerometer1RMS",
+          "Accelerometer2RMS",
+          "Temperature"
+        ],
+        "raw": [
+          "Accelerometer1RMS",
+          "Accelerometer2RMS",
+          "Volume_Flow_RateRMS"
+        ],
+        "expected": [
+          "Accelerometer1RMS",
+          "Accelerometer2RMS"
+        ]
+      },
+      "other/7.csv": {
+        "twin": [
+          "Accelerometer1RMS",
+          "Accelerometer2RMS",
+          "Voltage"
+        ],
+        "raw": [
+          "Accelerometer1RMS",
+          "Accelerometer2RMS",
+          "Voltage"
+        ],
+        "expected": [
+          "Accelerometer1RMS",
+          "Accelerometer2RMS"
+        ]
+      },
+      "other/8.csv": {
+        "twin": [
+          "Accelerometer1RMS",
+          "Accelerometer2RMS",
+          "Thermocouple"
+        ],
+        "raw": [
+          "Accelerometer1RMS",
+          "Accelerometer2RMS",
+          "Thermocouple"
+        ],
+        "expected": [
+          "Accelerometer1RMS",
+          "Accelerometer2RMS"
+        ]
+      },
+      "other/9.csv": {
+        "twin": [
+          "Thermocouple",
+          "Temperature",
+          "Accelerometer1RMS"
+        ],
+        "raw": [
+          "Accelerometer1RMS",
+          "Accelerometer2RMS",
+          "Temperature"
+        ],
+        "expected": [
+          "Accelerometer1RMS",
+          "Accelerometer2RMS"
+        ]
+      },
+      "valve1/0.csv": {
+        "twin": [
+          "Temperature",
+          "Volume_Flow_RateRMS",
+          "Thermocouple"
+        ],
+        "raw": [
+          "Thermocouple",
+          "Volume_Flow_RateRMS",
+          "Temperature"
+        ],
+        "expected": [
+          "Pressure",
+          "Volume_Flow_RateRMS"
+        ]
+      },
+      "valve1/1.csv": {
+        "twin": [
+          "Thermocouple",
+          "Volume_Flow_RateRMS",
+          "Accelerometer2RMS"
+        ],
+        "raw": [
+          "Accelerometer2RMS",
+          "Volume_Flow_RateRMS",
+          "Thermocouple"
+        ],
+        "expected": [
+          "Pressure",
+          "Volume_Flow_RateRMS"
+        ]
+      },
+      "valve1/10.csv": {
+        "twin": [
+          "Temperature",
+          "Volume_Flow_RateRMS",
+          "Accelerometer1RMS"
+        ],
+        "raw": [
+          "Temperature",
+          "Volume_Flow_RateRMS",
+          "Accelerometer1RMS"
+        ],
+        "expected": [
+          "Pressure",
+          "Volume_Flow_RateRMS"
+        ]
+      },
+      "valve1/11.csv": {
+        "twin": [
+          "Volume_Flow_RateRMS",
+          "Temperature",
+          "Current"
+        ],
+        "raw": [
+          "Volume_Flow_RateRMS",
+          "Current",
+          "Voltage"
+        ],
+        "expected": [
+          "Pressure",
+          "Volume_Flow_RateRMS"
+        ]
+      },
+      "valve1/12.csv": {
+        "twin": [
+          "Temperature",
+          "Accelerometer2RMS",
+          "Volume_Flow_RateRMS"
+        ],
+        "raw": [
+          "Temperature",
+          "Volume_Flow_RateRMS",
+          "Accelerometer2RMS"
+        ],
+        "expected": [
+          "Pressure",
+          "Volume_Flow_RateRMS"
+        ]
+      },
+      "valve1/13.csv": {
+        "twin": [
+          "Volume_Flow_RateRMS",
+          "Thermocouple",
+          "Temperature"
+        ],
+        "raw": [
+          "Volume_Flow_RateRMS",
+          "Thermocouple",
+          "Temperature"
+        ],
+        "expected": [
+          "Pressure",
+          "Volume_Flow_RateRMS"
+        ]
+      },
+      "valve1/14.csv": {
+        "twin": [
+          "Volume_Flow_RateRMS",
+          "Thermocouple",
+          "Accelerometer2RMS"
+        ],
+        "raw": [
+          "Volume_Flow_RateRMS",
+          "Thermocouple",
+          "Voltage"
+        ],
+        "expected": [
+          "Pressure",
+          "Volume_Flow_RateRMS"
+        ]
+      },
+      "valve1/15.csv": {
+        "twin": [
+          "Volume_Flow_RateRMS",
+          "Thermocouple",
+          "Temperature"
+        ],
+        "raw": [
+          "Temperature",
+          "Volume_Flow_RateRMS",
+          "Thermocouple"
+        ],
+        "expected": [
+          "Pressure",
+          "Volume_Flow_RateRMS"
+        ]
+      },
+      "valve1/2.csv": {
+        "twin": [
+          "Temperature",
+          "Thermocouple",
+          "Accelerometer1RMS"
+        ],
+        "raw": [
+          "Temperature",
+          "Thermocouple",
+          "Volume_Flow_RateRMS"
+        ],
+        "expected": [
+          "Pressure",
+          "Volume_Flow_RateRMS"
+        ]
+      },
+      "valve1/3.csv": {
+        "twin": [
+          "Volume_Flow_RateRMS",
+          "Accelerometer1RMS",
+          "Voltage"
+        ],
+        "raw": [
+          "Volume_Flow_RateRMS",
+          "Accelerometer1RMS",
+          "Voltage"
+        ],
+        "expected": [
+          "Pressure",
+          "Volume_Flow_RateRMS"
+        ]
+      },
+      "valve1/4.csv": {
+        "twin": [
+          "Volume_Flow_RateRMS",
+          "Accelerometer1RMS",
+          "Accelerometer2RMS"
+        ],
+        "raw": [
+          "Volume_Flow_RateRMS",
+          "Thermocouple",
+          "Accelerometer1RMS"
+        ],
+        "expected": [
+          "Pressure",
+          "Volume_Flow_RateRMS"
+        ]
+      },
+      "valve1/5.csv": {
+        "twin": [
+          "Volume_Flow_RateRMS",
+          "Thermocouple",
+          "Accelerometer1RMS"
+        ],
+        "raw": [
+          "Volume_Flow_RateRMS",
+          "Thermocouple",
+          "Accelerometer2RMS"
+        ],
+        "expected": [
+          "Pressure",
+          "Volume_Flow_RateRMS"
+        ]
+      },
+      "valve1/6.csv": {
+        "twin": [
+          "Thermocouple",
+          "Volume_Flow_RateRMS",
+          "Accelerometer1RMS"
+        ],
+        "raw": [
+          "Thermocouple",
+          "Volume_Flow_RateRMS",
+          "Accelerometer1RMS"
+        ],
+        "expected": [
+          "Pressure",
+          "Volume_Flow_RateRMS"
+        ]
+      },
+      "valve1/7.csv": {
+        "twin": [
+          "Thermocouple",
+          "Volume_Flow_RateRMS",
+          "Accelerometer2RMS"
+        ],
+        "raw": [
+          "Volume_Flow_RateRMS",
+          "Thermocouple",
+          "Pressure"
+        ],
+        "expected": [
+          "Pressure",
+          "Volume_Flow_RateRMS"
+        ]
+      },
+      "valve1/8.csv": {
+        "twin": [
+          "Volume_Flow_RateRMS",
+          "Thermocouple",
+          "Accelerometer2RMS"
+        ],
+        "raw": [
+          "Volume_Flow_RateRMS",
+          "Thermocouple",
+          "Temperature"
+        ],
+        "expected": [
+          "Pressure",
+          "Volume_Flow_RateRMS"
+        ]
+      },
+      "valve1/9.csv": {
+        "twin": [
+          "Volume_Flow_RateRMS",
+          "Temperature",
+          "Voltage"
+        ],
+        "raw": [
+          "Temperature",
+          "Volume_Flow_RateRMS",
+          "Thermocouple"
+        ],
+        "expected": [
+          "Pressure",
+          "Volume_Flow_RateRMS"
+        ]
+      },
+      "valve2/0.csv": {
+        "twin": [
+          "Temperature",
+          "Volume_Flow_RateRMS",
+          "Accelerometer1RMS"
+        ],
+        "raw": [
+          "Temperature",
+          "Volume_Flow_RateRMS",
+          "Accelerometer1RMS"
+        ],
+        "expected": [
+          "Pressure",
+          "Volume_Flow_RateRMS"
+        ]
+      },
+      "valve2/1.csv": {
+        "twin": [
+          "Volume_Flow_RateRMS",
+          "Current",
+          "Pressure"
+        ],
+        "raw": [
+          "Volume_Flow_RateRMS",
+          "Temperature",
+          "Accelerometer2RMS"
+        ],
+        "expected": [
+          "Pressure",
+          "Volume_Flow_RateRMS"
+        ]
+      },
+      "valve2/2.csv": {
+        "twin": [
+          "Temperature",
+          "Thermocouple",
+          "Volume_Flow_RateRMS"
+        ],
+        "raw": [
+          "Temperature",
+          "Thermocouple",
+          "Volume_Flow_RateRMS"
+        ],
+        "expected": [
+          "Pressure",
+          "Volume_Flow_RateRMS"
+        ]
+      },
+      "valve2/3.csv": {
+        "twin": [
+          "Volume_Flow_RateRMS",
+          "Temperature",
+          "Voltage"
+        ],
+        "raw": [
+          "Volume_Flow_RateRMS",
+          "Temperature",
+          "Accelerometer2RMS"
+        ],
+        "expected": [
+          "Pressure",
+          "Volume_Flow_RateRMS"
+        ]
+      }
+    },
+    "leaderboard": {
+      "Conv-AE": [
+        0.78,
+        13.55,
+        28.02
+      ],
+      "MSET": [
+        0.78,
+        39.73,
+        14.13
+      ],
+      "T-squared+Q (PCA)": [
+        0.76,
+        26.62,
+        24.92
+      ],
+      "LSTM-AE": [
+        0.74,
+        29.96,
+        25.92
+      ],
+      "T-squared": [
+        0.66,
+        19.21,
+        42.6
+      ],
+      "LSTM-VAE": [
+        0.56,
+        9.13,
+        55.03
+      ],
+      "Vanilla LSTM": [
+        0.54,
+        12.54,
+        59.53
+      ],
+      "Vanilla AE": [
+        0.39,
+        2.59,
+        75.15
+      ],
+      "Isolation forest": [
+        0.29,
+        2.56,
+        82.89
+      ]
+    },
+    "runtime_s": 3.3
+  },
+  "stress": {
+    "baseline": {
+      "graph_f1": 0.941,
+      "effect_r": 0.999,
+      "effect_mae_pp": 3.0,
+      "best_lever_pred": "feed_rate-",
+      "best_lever_true": "feed_rate-",
+      "best_lever_correct": true,
+      "confounder_alarm": [],
+      "worst_lever_error": {
+        "spindle_speed+": [
+          -0.438,
+          -0.5
+        ]
+      },
+      "seconds": 7.4
+    },
+    "hidden confounder (ambient_temp)": {
+      "graph_f1": 0.765,
+      "effect_r": 0.953,
+      "effect_mae_pp": 10.1,
+      "best_lever_pred": "feed_rate-",
+      "best_lever_true": "feed_rate-",
+      "best_lever_correct": true,
+      "confounder_alarm": [
+        {
+          "a": "cabinet_fan",
+          "b": "tool_temp",
+          "residual_corr": 0.104
+        }
+      ],
+      "worst_lever_error": {
+        "cabinet_fan-": [
+          0.184,
+          0.0
+        ]
+      },
+      "seconds": 7.3
+    },
+    "hidden driver (material_hardness)": {
+      "graph_f1": 0.813,
+      "effect_r": 0.734,
+      "effect_mae_pp": 18.9,
+      "best_lever_pred": "coolant_flow+",
+      "best_lever_true": "feed_rate-",
+      "best_lever_correct": false,
+      "confounder_alarm": [],
+      "worst_lever_error": {
+        "spindle_speed-": [
+          -0.171,
+          0.348
+        ]
+      },
+      "seconds": 7.1
+    },
+    "small data (2,000 min)": {
+      "graph_f1": 0.81,
+      "effect_r": 0.773,
+      "effect_mae_pp": 21.3,
+      "best_lever_pred": "feed_rate-",
+      "best_lever_true": "feed_rate-",
+      "best_lever_correct": true,
+      "confounder_alarm": [],
+      "worst_lever_error": {
+        "coolant_flow-": [
+          0.201,
+          -0.444
+        ]
+      },
+      "seconds": 4.7
+    },
+    "noisy sensors (+10% noise)": {
+      "graph_f1": 0.919,
+      "effect_r": 0.999,
+      "effect_mae_pp": 3.1,
+      "best_lever_pred": "feed_rate-",
+      "best_lever_true": "feed_rate-",
+      "best_lever_correct": true,
+      "confounder_alarm": [
+        {
+          "a": "material_hardness",
+          "b": "motor_load",
+          "residual_corr": 0.157
+        },
+        {
+          "a": "tool_stress",
+          "b": "vibration",
+          "residual_corr": 0.111
+        }
+      ],
+      "worst_lever_error": {
+        "coolant_flow-": [
+          -0.3,
+          -0.364
+        ]
+      },
+      "seconds": 10.7
+    },
+    "missing sensor (tool_stress)": {
+      "graph_f1": 0.857,
+      "effect_r": 0.99,
+      "effect_mae_pp": 3.8,
+      "best_lever_pred": "feed_rate-",
+      "best_lever_true": "feed_rate-",
+      "best_lever_correct": true,
+      "confounder_alarm": [],
+      "worst_lever_error": {
+        "coolant_flow+": [
+          0.402,
+          0.285
+        ]
+      },
+      "seconds": 7.3
+    }
+  },
+  "scaling": [
+    {
+      "variables": 10,
+      "true_edges": 19,
+      "seconds": 0.2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "variables": 20,
+      "true_edges": 39,
+      "seconds": 0.7,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "variables": 40,
+      "true_edges": 86,
+      "seconds": 3.0,
+      "precision": 0.989,
+      "recall": 1.0,
+      "f1": 0.994
+    },
+    {
+      "variables": 80,
+      "true_edges": 172,
+      "seconds": 11.8,
+      "precision": 0.983,
+      "recall": 1.0,
+      "f1": 0.991
+    },
+    {
+      "variables": 160,
+      "true_edges": 324,
+      "seconds": 64.4,
+      "precision": 0.988,
+      "recall": 1.0,
+      "f1": 0.994
+    }
+  ],
+  "experiment_validation": [
+    {
+      "start": 3000,
+      "lever": "cabinet_fan",
+      "minutes": 1450,
+      "passive_error_pp": 2.6507841325978276,
+      "experiment_error_pp": 1.8116901035234,
+      "passive_sd": 0.01054507678194045,
+      "experiment_sd": 0.020824395284667934
+    },
+    {
+      "start": 5000,
+      "lever": "spindle_speed",
+      "minutes": 60,
+      "passive_error_pp": 22.26436859037062,
+      "experiment_error_pp": 22.26436859037062,
+      "passive_sd": 0.0,
+      "experiment_sd": 0.0
+    },
+    {
+      "start": 7500,
+      "lever": "spindle_speed",
+      "minutes": 899,
+      "passive_error_pp": 1.7287942415724067,
+      "experiment_error_pp": 1.761124360205435,
+      "passive_sd": 0.035640064594957936,
+      "experiment_sd": 0.036062068421650946
+    },
+    {
+      "start": 9000,
+      "lever": "coolant_flow",
+      "minutes": 780,
+      "passive_error_pp": 6.618951454139027,
+      "experiment_error_pp": 8.773599226066475,
+      "passive_sd": 0.02513328140712915,
+      "experiment_sd": 0.06698962555682492
+    },
+    {
+      "start": 10500,
+      "lever": "spindle_speed",
+      "minutes": 883,
+      "passive_error_pp": 5.526852684580747,
+      "experiment_error_pp": 4.430065960916979,
+      "passive_sd": 0.08726397008169418,
+      "experiment_sd": 0.056715232050515076
+    },
+    {
+      "start": 12000,
+      "lever": "feed_rate",
+      "minutes": 922,
+      "passive_error_pp": 26.032532057158832,
+      "experiment_error_pp": 26.162000017274462,
+      "passive_sd": 0.0,
+      "experiment_sd": 0.0
+    }
+  ]
+}

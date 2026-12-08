@@ -1,0 +1,597 @@
+{
+  "before": {
+    "window": [
+      0,
+      14000
+    ],
+    "graph_metrics": {
+      "tp": 16,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.941,
+      "f1": 0.97,
+      "shd": 1
+    },
+    "correlation_graph_metrics": {
+      "tp": 17,
+      "fp": 77,
+      "fn": 0,
+      "precision": 0.181,
+      "recall": 1.0,
+      "f1": 0.306,
+      "shd": 77
+    },
+    "effect_accuracy": {
+      "pearson_r": 0.9987894640825171,
+      "mae_pct_points": 3.085904278273219,
+      "sign_accuracy": 1.0,
+      "n_material_levers": 6,
+      "best_lever_pred": "feed_rate-",
+      "best_lever_true": "feed_rate-",
+      "true_baseline_risk": 0.15060024259205929
+    },
+    "baseline_risk_pred": 0.15284672336217303,
+    "best_plan": {
+      "action": "increase coolant_flow by 19.1%",
+      "cost": 19.1,
+      "predicted_reduction": 0.4505581299052175,
+      "ci90": [
+        0.4048056594531495,
+        0.49272670019765413
+      ],
+      "p_meets_target": 0.9575,
+      "true_reduction": 0.46297512943317964
+    },
+    "all_plans_true_met_target": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "baselines_true_reduction_at_10pct": {
+      "correlation": {
+        "choice": "spindle_speed+",
+        "true_reduction": -0.5817950196412403
+      },
+      "predictive_ml": {
+        "choice": "cabinet_fan+",
+        "true_reduction": 0.0
+      },
+      "causal_twin": {
+        "choice": "feed_rate-",
+        "true_reduction": 0.45050276069873274
+      }
+    },
+    "predictive_ml_auc": 0.8563473058819657,
+    "levers": [
+      {
+        "lever": "spindle_speed",
+        "direction": "reduce",
+        "risk_reduction_at_10pct": 0.35871204556134617,
+        "verdict": "effective",
+        "min_change_for_target": 0.14258127229052633
+      },
+      {
+        "lever": "spindle_speed",
+        "direction": "increase",
+        "risk_reduction_at_10pct": -0.5410013378965095,
+        "verdict": "harmful",
+        "min_change_for_target": null
+      },
+      {
+        "lever": "feed_rate",
+        "direction": "reduce",
+        "risk_reduction_at_10pct": 0.4355164354283284,
+        "verdict": "effective",
+        "min_change_for_target": 0.10673775884371672
+      },
+      {
+        "lever": "feed_rate",
+        "direction": "increase",
+        "risk_reduction_at_10pct": -0.7733417689756052,
+        "verdict": "harmful",
+        "min_change_for_target": null
+      },
+      {
+        "lever": "coolant_flow",
+        "direction": "reduce",
+        "risk_reduction_at_10pct": -0.34444237069712824,
+        "verdict": "harmful",
+        "min_change_for_target": null
+      },
+      {
+        "lever": "coolant_flow",
+        "direction": "increase",
+        "risk_reduction_at_10pct": 0.25958838518268423,
+        "verdict": "effective",
+        "min_change_for_target": 0.19019379074992393
+      },
+      {
+        "lever": "cabinet_fan",
+        "direction": "reduce",
+        "risk_reduction_at_10pct": 0.0,
+        "verdict": "negligible",
+        "min_change_for_target": null
+      },
+      {
+        "lever": "cabinet_fan",
+        "direction": "increase",
+        "risk_reduction_at_10pct": 0.0,
+        "verdict": "negligible",
+        "min_change_for_target": null
+      }
+    ],
+    "lever_true": {
+      "spindle_speed-": 0.3741790398807132,
+      "spindle_speed+": -0.5817950196412403,
+      "feed_rate-": 0.45050276069873274,
+      "feed_rate+": -0.826943692287238,
+      "coolant_flow-": -0.4314257050328183,
+      "coolant_flow+": 0.29462846846271684,
+      "cabinet_fan-": 0.0,
+      "cabinet_fan+": 0.0
+    },
+    "confidence": {
+      "score": 87.1,
+      "components": {
+        "graph_stability": 1.0,
+        "effect_precision": 0.902,
+        "target_probability": 0.958,
+        "refutations": 0.514,
+        "hidden_confounding": 1.0
+      }
+    },
+    "placebo": {
+      "passed": true,
+      "spurious_edges_from_placebos": []
+    },
+    "split_half_gap": 0.1457637745411111,
+    "narrative": "Increasing **coolant_flow** by **19.1%** (22.4 -> 26.7 L/min) is predicted to cut failure risk from **15.0%** to **8.2%** per cycle (-45%, 90% CI 40% to 49%).\n\nMechanism for coolant_flow: `coolant_flow -> tool_temp -> tool_stress -> failure`; weakest link re-discovered in 100% of bootstrap resamples.\n\nChanging **cabinet_fan** produces negligible improvement (+0.0% at a 10% change) even though it is correlated with failure (r = +0.22) - there is no causal path from it to failure.",
+    "incidents": [
+      {
+        "minute": 6503,
+        "root_cause": "material_hardness",
+        "top": [
+          [
+            "tool_stress",
+            0.934
+          ],
+          [
+            "motor_load",
+            0.932
+          ],
+          [
+            "material_hardness",
+            0.907
+          ],
+          [
+            "tool_temp",
+            0.9
+          ]
+        ]
+      },
+      {
+        "minute": 9198,
+        "root_cause": "material_hardness",
+        "top": [
+          [
+            "tool_stress",
+            0.486
+          ],
+          [
+            "tool_temp",
+            0.475
+          ],
+          [
+            "motor_load",
+            0.472
+          ],
+          [
+            "material_hardness",
+            0.472
+          ]
+        ]
+      },
+      {
+        "minute": 10474,
+        "root_cause": "material_hardness",
+        "top": [
+          [
+            "tool_stress",
+            0.795
+          ],
+          [
+            "tool_temp",
+            0.781
+          ],
+          [
+            "motor_load",
+            0.759
+          ],
+          [
+            "material_hardness",
+            0.723
+          ]
+        ]
+      }
+    ]
+  },
+  "current": {
+    "window": [
+      14000,
+      24000
+    ],
+    "graph_metrics": {
+      "tp": 17,
+      "fp": 2,
+      "fn": 1,
+      "precision": 0.895,
+      "recall": 0.944,
+      "f1": 0.919,
+      "shd": 3
+    },
+    "correlation_graph_metrics": {
+      "tp": 16,
+      "fp": 66,
+      "fn": 2,
+      "precision": 0.195,
+      "recall": 0.889,
+      "f1": 0.32,
+      "shd": 68
+    },
+    "effect_accuracy": {
+      "pearson_r": 0.9996325581775211,
+      "mae_pct_points": 3.690942531209228,
+      "sign_accuracy": 1.0,
+      "n_material_levers": 4,
+      "best_lever_pred": "spindle_speed-",
+      "best_lever_true": "spindle_speed-",
+      "true_baseline_risk": 0.4636036142343853
+    },
+    "baseline_risk_pred": 0.4851574734360044,
+    "best_plan": {
+      "action": "reduce spindle_speed by 7.9%",
+      "cost": 23.7,
+      "predicted_reduction": 0.45462446471041074,
+      "ci90": [
+        0.43786416294041086,
+        0.47250166875867905
+      ],
+      "p_meets_target": 1.0,
+      "true_reduction": 0.5112769416097886
+    },
+    "all_plans_true_met_target": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "baselines_true_reduction_at_10pct": {
+      "correlation": {
+        "choice": "cabinet_fan-",
+        "true_reduction": 0.0
+      },
+      "predictive_ml": {
+        "choice": "feed_rate-",
+        "true_reduction": 0.3381801926227703
+      },
+      "causal_twin": {
+        "choice": "spindle_speed-",
+        "true_reduction": 0.5820821573534263
+      }
+    },
+    "predictive_ml_auc": 0.8569470717293535,
+    "levers": [
+      {
+        "lever": "spindle_speed",
+        "direction": "reduce",
+        "risk_reduction_at_10pct": 0.5205781749729936,
+        "verdict": "effective",
+        "min_change_for_target": 0.07897807065475174
+      },
+      {
+        "lever": "spindle_speed",
+        "direction": "increase",
+        "risk_reduction_at_10pct": -0.6051861981087578,
+        "verdict": "harmful",
+        "min_change_for_target": null
+      },
+      {
+        "lever": "feed_rate",
+        "direction": "reduce",
+        "risk_reduction_at_10pct": 0.29632068928900557,
+        "verdict": "effective",
+        "min_change_for_target": 0.17087904639577203
+      },
+      {
+        "lever": "feed_rate",
+        "direction": "increase",
+        "risk_reduction_at_10pct": -0.2996675163060829,
+        "verdict": "harmful",
+        "min_change_for_target": null
+      },
+      {
+        "lever": "coolant_flow",
+        "direction": "reduce",
+        "risk_reduction_at_10pct": -0.04538519870992874,
+        "verdict": "weak",
+        "min_change_for_target": null
+      },
+      {
+        "lever": "coolant_flow",
+        "direction": "increase",
+        "risk_reduction_at_10pct": 0.037586599098460405,
+        "verdict": "weak",
+        "min_change_for_target": null
+      },
+      {
+        "lever": "cabinet_fan",
+        "direction": "reduce",
+        "risk_reduction_at_10pct": 0.0,
+        "verdict": "negligible",
+        "min_change_for_target": null
+      },
+      {
+        "lever": "cabinet_fan",
+        "direction": "increase",
+        "risk_reduction_at_10pct": 0.0,
+        "verdict": "negligible",
+        "min_change_for_target": null
+      }
+    ],
+    "lever_true": {
+      "spindle_speed-": 0.5820821573534263,
+      "spindle_speed+": -0.7139617545178525,
+      "feed_rate-": 0.3381801926227703,
+      "feed_rate+": -0.3693456997174438,
+      "coolant_flow-": -0.0485621297333696,
+      "coolant_flow+": 0.04786784503710484,
+      "cabinet_fan-": 0.0,
+      "cabinet_fan+": 0.0
+    },
+    "confidence": {
+      "score": 97.4,
+      "components": {
+        "graph_stability": 1.0,
+        "effect_precision": 0.962,
+        "target_probability": 1.0,
+        "refutations": 0.906,
+        "hidden_confounding": 1.0
+      }
+    },
+    "placebo": {
+      "passed": true,
+      "spurious_edges_from_placebos": []
+    },
+    "split_half_gap": 0.02828954367912173,
+    "narrative": "Reducing **spindle_speed** by **7.9%** (3157.5 -> 2908.0 rpm) is predicted to cut failure risk from **49.1%** to **26.8%** per cycle (-45%, 90% CI 44% to 47%).\n\nMechanism for spindle_speed: `spindle_speed -> tool_temp -> tool_stress -> failure` (+4 weaker parallel paths); weakest link re-discovered in 100% of bootstrap resamples.\n\nChanging **cabinet_fan** produces negligible improvement (+0.0% at a 10% change) even though it is correlated with failure (r = +0.64) - there is no causal path from it to failure.",
+    "incidents": [
+      {
+        "minute": 14728,
+        "root_cause": "ambient_temp",
+        "top": [
+          [
+            "tool_stress",
+            0.87
+          ],
+          [
+            "tool_temp",
+            0.799
+          ],
+          [
+            "ambient_temp",
+            0.63
+          ],
+          [
+            "motor_load",
+            0.443
+          ]
+        ]
+      },
+      {
+        "minute": 17676,
+        "root_cause": "ambient_temp",
+        "top": [
+          [
+            "tool_stress",
+            0.925
+          ],
+          [
+            "tool_temp",
+            0.909
+          ],
+          [
+            "ambient_temp",
+            0.578
+          ],
+          [
+            "motor_load",
+            0.121
+          ]
+        ]
+      },
+      {
+        "minute": 20407,
+        "root_cause": "ambient_temp",
+        "top": [
+          [
+            "tool_stress",
+            0.892
+          ],
+          [
+            "tool_temp",
+            0.876
+          ],
+          [
+            "ambient_temp",
+            0.484
+          ],
+          [
+            "motor_load",
+            0.455
+          ]
+        ]
+      }
+    ]
+  },
+  "drift": [
+    {
+      "window_end": 10000,
+      "kinds": [
+        "EFFECT"
+      ],
+      "severity": "medium",
+      "added": [],
+      "removed": [],
+      "effect_changes": [
+        [
+          "coolant_flow+10%",
+          0.276,
+          0.101
+        ]
+      ],
+      "best_lever_before": "feed_rate-10%",
+      "best_lever_after": "feed_rate-10%"
+    },
+    {
+      "window_end": 12000,
+      "kinds": [
+        "EFFECT"
+      ],
+      "severity": "medium",
+      "added": [],
+      "removed": [],
+      "effect_changes": [
+        [
+          "coolant_flow+10%",
+          0.101,
+          0.355
+        ]
+      ],
+      "best_lever_before": "feed_rate-10%",
+      "best_lever_after": "feed_rate-10%"
+    },
+    {
+      "window_end": 18000,
+      "kinds": [
+        "EFFECT",
+        "POLICY"
+      ],
+      "severity": "high",
+      "added": [],
+      "removed": [],
+      "effect_changes": [
+        [
+          "spindle_speed-10%",
+          0.27,
+          0.422
+        ],
+        [
+          "coolant_flow+10%",
+          0.216,
+          0.011
+        ]
+      ],
+      "best_lever_before": "feed_rate-10%",
+      "best_lever_after": "spindle_speed-10%"
+    }
+  ],
+  "runtime_s": 179.60254907608032,
+  "online_alarms": [
+    {
+      "mechanism": "tool_temp",
+      "direction": "down",
+      "alarm_at": 14013,
+      "change_point": 14000,
+      "confirmed_at": 15213,
+      "persistent_shift_sigma": -0.69,
+      "segment_start": 0,
+      "relearned_at": 19000
+    }
+  ],
+  "online_transients": 2,
+  "window_f1": [
+    {
+      "window": [
+        0,
+        6000
+      ],
+      "regime": 1,
+      "f1": 0.941
+    },
+    {
+      "window": [
+        2000,
+        8000
+      ],
+      "regime": 1,
+      "f1": 0.97
+    },
+    {
+      "window": [
+        4000,
+        10000
+      ],
+      "regime": 1,
+      "f1": 0.971
+    },
+    {
+      "window": [
+        6000,
+        12000
+      ],
+      "regime": 1,
+      "f1": 1.0
+    },
+    {
+      "window": [
+        8000,
+        14000
+      ],
+      "regime": 1,
+      "f1": 0.941
+    },
+    {
+      "window": [
+        10000,
+        16000
+      ],
+      "regime": 0,
+      "f1": null
+    },
+    {
+      "window": [
+        12000,
+        18000
+      ],
+      "regime": 0,
+      "f1": null
+    },
+    {
+      "window": [
+        14000,
+        20000
+      ],
+      "regime": 2,
+      "f1": 0.909
+    },
+    {
+      "window": [
+        16000,
+        22000
+      ],
+      "regime": 2,
+      "f1": 0.914
+    },
+    {
+      "window": [
+        18000,
+        24000
+      ],
+      "regime": 2,
+      "f1": 0.865
+    }
+  ]
+}
